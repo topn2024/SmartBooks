@@ -1,0 +1,29 @@
+{
+  "name": "smartbooks",
+  "version": "1.0.0",
+  "description": "SmartBooks - 小微企业智能记账系统",
+  "private": true,
+  "license": "MIT",
+  "author": "SmartBooks Team",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "db:generate": "pnpm --filter @smartbooks/api db:generate",
+    "db:migrate": "pnpm --filter @smartbooks/api db:migrate",
+    "db:seed": "pnpm --filter @smartbooks/api db:seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.0",
+    "prettier": "^3.2.0",
+    "eslint": "^8.57.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
